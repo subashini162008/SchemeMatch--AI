@@ -1,0 +1,6 @@
+{
+  "name": "SchemeMatch AI",
+  "description": "AI-powered government scheme discovery, explainable eligibility matching, document gap detection, and interactive 60-75s cinematic technology demo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
